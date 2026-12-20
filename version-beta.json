@@ -1,8 +1,8 @@
 {
-  "versao": "0.23.0",
-  "alpha": "0.23",
+  "versao": "0.24.0",
+  "alpha": "0.24",
   "canal": "beta",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/HALO_Alpha_0.23_instalador.zxp",
-  "sha256": "5c3877f1275514901987f8e5039aa67a4a74171c07d45ce9c3a62685fd78309d",
-  "notas": "Varredura completa de correcoes: atualizacao automatica destravada (manifest), Sweep Pro sem residual, lote com rollback, download so https com hash. Visual aprovado intacto."
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/HALO_Alpha_0.24_instalador.zxp",
+  "sha256": "8838977e8c04878f48597c203dc78180b847b4e240e0414cd4f91025fced0b11",
+  "notas": "Onboarding completo na primeira execucao: tour guiado da camada ao glow, pulavel, nao repete, ver tour de novo na ajuda. Visual aprovado intacto."
 }
