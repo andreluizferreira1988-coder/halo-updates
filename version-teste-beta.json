@@ -1,1 +1,8 @@
-{"versao": "0.22.0", "alpha": "0.22", "canal": "beta", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/HALO_TESTE_Alpha_0.22_instalador.zxp", "sha256": "94499fd24f1014d68f818fb63f3d1faaf27c837fdc045c90bb57284eb156d745", "notas": "Redesign visual completo: moderno, minimalista, previa do glow como heroi, presets em cartoes, sliders legiveis e foco visivel. So visual - funcao igual a 0.21."}
+{
+  "versao": "0.23.0",
+  "alpha": "0.23",
+  "canal": "beta",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/HALO_TESTE_Alpha_0.23_instalador.zxp",
+  "sha256": "61eb3d5bdda9ee10954a04455beaacd11ff399bff74d8d32dea1187992549fa8",
+  "notas": "Varredura completa de correcoes: atualizacao automatica destravada (manifest), Sweep Pro sem residual, lote com rollback, download so https com hash. Visual aprovado intacto."
+}
