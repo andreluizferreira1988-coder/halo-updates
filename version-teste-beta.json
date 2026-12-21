@@ -1,8 +1,8 @@
 {
-  "versao": "0.26.0",
-  "alpha": "0.26",
+  "versao": "0.27.0",
+  "alpha": "0.27",
   "canal": "beta",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_TESTE_Alpha_0.26_instalador.zxp",
-  "sha256": "6923c2b0ee41675639520c7c4121cd8208c83642e74a7ac63cb330320c0900d3",
-  "notas": "PixelHalo Alpha 0.26 - tema grafite + verde-limao da linha Pixel. So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima."
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_TESTE_Alpha_0.27_instalador.zxp",
+  "sha256": "d73ce9afebed8cc524231c7a08d3c05c1d6c344aa6f05f57cf4b39725729273d",
+  "notas": "PixelHalo Alpha 0.27 - canal beta (TESTE): mega revisao, atualizacao a prova de falha."
 }
