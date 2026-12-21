@@ -1,8 +1,8 @@
 {
-  "versao": "0.27.0",
-  "alpha": "0.27",
+  "versao": "0.31.0",
+  "alpha": "0.31",
   "canal": "beta",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.27_instalador.zxp",
-  "sha256": "7fb4db43da08d16c314ef4b2be351fb83d6cd7a92f01757533dc9337abb34b52",
-  "notas": "PixelHalo Alpha 0.27 - canal beta (oficial): mega revisao, atualizacao a prova de falha."
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.31_instalador.zxp",
+  "sha256": "a744fd37667c0954aa627c88f4a5736cb2b7ec3d2fab5c9231c99e08cfbdbf05",
+  "notas": "PixelHalo Alpha 0.31 - todas as funcoes visiveis, aplicar sem desfazer glow valido, previa com camada selecionada, atualizacao sem converter variante."
 }
