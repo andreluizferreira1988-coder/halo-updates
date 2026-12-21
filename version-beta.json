@@ -1,8 +1,8 @@
 {
-  "versao": "0.24.0",
-  "alpha": "0.24",
+  "versao": "0.26.0",
+  "alpha": "0.26",
   "canal": "beta",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/HALO_Alpha_0.24_instalador.zxp",
-  "sha256": "8838977e8c04878f48597c203dc78180b847b4e240e0414cd4f91025fced0b11",
-  "notas": "Onboarding completo na primeira execucao: tour guiado da camada ao glow, pulavel, nao repete, ver tour de novo na ajuda. Visual aprovado intacto."
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.26_instalador.zxp",
+  "sha256": "8bd0710b7177760faa911775e5838b9fdb1183419410891829959e26c5182a2b",
+  "notas": "PixelHalo Alpha 0.26 - tema grafite + verde-limao da linha Pixel. So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima."
 }
