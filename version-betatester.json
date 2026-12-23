@@ -1,8 +1,1 @@
-{
-  "versao": "0.31.0",
-  "alpha": "0.31",
-  "canal": "estavel",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_BETATESTER_Alpha_0.31_instalador.zxp",
-  "sha256": "605f0518155e93db2b1b9cfcda68fbc5bce626bb7605ef24c0baa88a3adf3daa",
-  "notas": "PixelHalo Alpha 0.31 - todas as funcoes visiveis, aplicar sem desfazer glow valido, previa com camada selecionada, atualizacao sem converter variante."
-}
+{"versao": "0.33.0", "alpha": "0.33", "canal": "estavel", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_BETATESTER_Alpha_0.33_instalador.zxp", "sha256": "10bc978289d8ec42ab00392d7835c98f22aa72c3b7b32431250943494cd65816", "notas": "Correcoes: trocar de preset atualiza a animacao por keyframes; trocar de movimento respeita a posicao que voce mudou; Light Sweep atravessa a camada inteira; glow + animacao vira um so Ctrl+Z; Parar volta ao ajuste mais novo."}
