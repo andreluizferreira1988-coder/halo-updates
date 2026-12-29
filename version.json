@@ -1,9 +1,1 @@
-{
-  "versao": "0.46.0",
-  "alpha": "0.46",
-  "canal": "estavel",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.46_painel.zip",
-  "sha256": "58991b8405b396d651e01d6dbed69dd2f77d5daf25c2ec0a70e2b9146882e2b8",
-  "tamanho": 191563,
-  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Glow/Sweep iguais aos da 0.45. Ver changelog no painel."
-}
+{"versao": "0.50.0", "alpha": "0.50", "canal": "estavel", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.50_painel.zip", "sha256": "08c666fb49ea9de0de38b448a167ae53cdc4e184a8c67a49875ba067aec97324", "tamanho": 202090, "notas": "Glow nativo no Premiere (nucleo + aura com Gaussian Blur/Tint nativos, remover limpa a pilha; Sweep/animacao seguem so no After, blend Screen manual por enquanto) + motor do After intacto. Ver changelog no painel."}
