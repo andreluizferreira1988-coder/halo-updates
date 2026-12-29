@@ -1,1 +1,9 @@
-{"versao": "0.42.0", "alpha": "0.42", "canal": "estavel", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_BETATESTER_Alpha_0.42_painel.zip", "sha256": "74a8c625be88f2cd4f33144349bf1d5b733198f23480fc097e850b98732598e5", "tamanho": 147065, "notas": "Teste real no After: Sweep com escolha clara So sweep (sem glow) ou Sweep + glow (padrao com glow, como o provado); Logo&Texto sem camada mostra guia na aba; atualizacao direto dentro do plugin pelo zip do painel (SHA-256 + tamanho, backup/rollback, reiniciar). Ver changelog no painel."}
+{
+  "versao": "0.46.0",
+  "alpha": "0.46",
+  "canal": "estavel",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_BETATESTER_Alpha_0.46_painel.zip",
+  "sha256": "51f332737617ff1c282356b38f82e2ad0ac64f117ae229b209b835dcf06521da",
+  "tamanho": 191597,
+  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Glow/Sweep iguais aos da 0.45. Ver changelog no painel."
+}

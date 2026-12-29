@@ -1,9 +1,9 @@
 {
-  "versao": "0.44.0",
-  "alpha": "0.44",
+  "versao": "0.46.0",
+  "alpha": "0.46",
   "canal": "estavel",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.44_painel.zip",
-  "sha256": "c8e8528ce9a196e135a89d05bea6f1edb7882769b5ac2314091ce7923714e1e9",
-  "tamanho": 190675,
-  "notas": "Alpha 0.44: UI/UX reformulada, onboarding igual em 3 passos, fonte Inter embutida, icones animados, expressoes de limiar/cor do Glow. Atualizacao direta por zip de painel. Prova no After do Andre pendente."
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/halo-updates/main/PixelHalo_Alpha_0.46_painel.zip",
+  "sha256": "58991b8405b396d651e01d6dbed69dd2f77d5daf25c2ec0a70e2b9146882e2b8",
+  "tamanho": 191563,
+  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Glow/Sweep iguais aos da 0.45. Ver changelog no painel."
 }
